@@ -1,5 +1,160 @@
 [
   {
+    "id": "prod-1795969983724",
+    "title": "Vinayakar statue falls",
+    "category": "decor",
+    "price": 1950,
+    "originalPrice": 2600,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795969969/mohanraj_legacy/decor/rjn2hmsbacruxf7rxmxj.webp",
+    "rating": 5,
+    "reviewsCount": 71
+  },
+  {
+    "id": "prod-1795969907203",
+    "title": "Budha statue",
+    "category": "decor",
+    "price": 2990,
+    "originalPrice": 3350,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795969888/mohanraj_legacy/decor/d4dauunyfxzuqjf0f03e.webp",
+    "rating": 5,
+    "reviewsCount": 54
+  },
+  {
+    "id": "prod-1795969842877",
+    "title": "Budha statue",
+    "category": "decor",
+    "price": 4499,
+    "originalPrice": 5600,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795969823/mohanraj_legacy/decor/nxwez9wewwasnf78ap4g.webp",
+    "rating": 5,
+    "reviewsCount": 77
+  },
+  {
+    "id": "prod-1795969774692",
+    "title": "Hand made Braclet  Good finising and quality  Feel confident",
+    "category": "fashion",
+    "price": 599,
+    "originalPrice": 750,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795958496/mohanraj_legacy/fashion/vh1wut392faxwlp8awnr.webp",
+    "rating": 5,
+    "reviewsCount": 45
+  },
+  {
+    "id": "prod-1795969735892",
+    "title": "Handpared Braclet",
+    "category": "fashion",
+    "price": 549,
+    "originalPrice": 699,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795958453/mohanraj_legacy/fashion/dff02oisksuz9gpy0t0q.webp",
+    "rating": 5,
+    "reviewsCount": 54
+  },
+  {
+    "id": "prod-1795969680047",
+    "title": "timeless beauty with our Blue Elegance Bracelet, featuring a graceful silver-tone design.",
+    "category": "fashion",
+    "price": 1499,
+    "originalPrice": 1650,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795954874/mohanraj_legacy/fashion/afariavuic67ygntszcc.webp",
+    "rating": 5,
+    "reviewsCount": 82
+  },
+  {
+    "id": "prod-1795969621792",
+    "title": "Hand prepared bamboo furniture strong quality and comfortable",
+    "category": "furniture",
+    "price": 66900,
+    "originalPrice": 69000,
+    "discountBadge": "Grab soon",
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945959/mohanraj_legacy/furniture/luoethnlfnqtleluvycg.webp",
+    "rating": 5,
+    "reviewsCount": 75
+  },
+  {
+    "id": "prod-1795969559797",
+    "title": "Bamboo Hanging Swing Chair with Armrests",
+    "category": "furniture",
+    "price": 12000,
+    "originalPrice": 14500,
+    "discountBadge": "Fast moving",
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945931/mohanraj_legacy/furniture/c9xqriwp9duqakj1ddl5.webp",
+    "rating": 5,
+    "reviewsCount": 77
+  },
+  {
+    "id": "prod-1795969516336",
+    "title": "Bamboo dining table hand prepared good construction",
+    "category": "furniture",
+    "price": 13000,
+    "originalPrice": 14999,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945919/mohanraj_legacy/furniture/rx69cucvagkkglidsdnu.webp",
+    "rating": 5,
+    "reviewsCount": 58
+  },
+  {
+    "id": "prod-1795969477536",
+    "title": "Hand prepared bamboo furniture strong quality and comfortable",
+    "category": "furniture",
+    "price": 60000,
+    "originalPrice": 64000,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945783/mohanraj_legacy/furniture/rkxzaoaoo3zhzcwqjrix.webp",
+    "rating": 5,
+    "reviewsCount": 47
+  },
+  {
+    "id": "prod-1795969426811",
+    "title": "Black Dragon keychain  Unique glowing eye",
+    "category": "gifts",
+    "price": 350,
+    "originalPrice": 499,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795946127/mohanraj_legacy/gifts/pzjy0git4qtg94no5h7e.webp",
+    "rating": 5,
+    "reviewsCount": 55
+  },
+  {
+    "id": "prod-1795969392400",
+    "title": "Whit Dragon keychain  Unique glowing eye",
+    "category": "gifts",
+    "price": 350,
+    "originalPrice": 499,
+    "discountBadge": "Fast selling",
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795946107/mohanraj_legacy/gifts/kfnd0w21zygzzxjgga5q.webp",
+    "rating": 5,
+    "reviewsCount": 81
+  },
+  {
+    "id": "prod-1795969321625",
+    "title": "Golden crystal with multi colour  Hand prepared",
+    "category": "fashion",
+    "price": 599,
+    "originalPrice": 999,
+    "discountBadge": "TRENDING",
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795954138/mohanraj_legacy/fashion/mu8iipaev7dl2eva5bym.webp",
+    "rating": 5,
+    "reviewsCount": 79
+  },
+  {
+    "id": "prod-1795969261998",
+    "title": "Astrology braclet  Hand prepared",
+    "category": "fashion",
+    "price": 1149,
+    "originalPrice": 1659,
+    "discountBadge": "Top pick",
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795953726/mohanraj_legacy/fashion/zslshcr4ddpmdapvg3vh.webp",
+    "rating": 5,
+    "reviewsCount": 56
+  },
+  {
+    "id": "prod-1795969200624",
+    "title": "Astrology braclet  Hand prepared",
+    "category": "fashion",
+    "price": 1049,
+    "originalPrice": 1250,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795944757/mohanraj_legacy/fashion/v3tdrwwjadz9vpnkpmmw.webp",
+    "rating": 5,
+    "reviewsCount": 42
+  },
+  {
     "id": "prod-1795969065178",
     "title": "Astrology braclet  Hand prepared",
     "category": "fashion",

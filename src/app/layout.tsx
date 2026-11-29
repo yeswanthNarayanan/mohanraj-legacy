@@ -114,6 +114,9 @@ export const metadata: Metadata = {
     'geo.position': '11.6643;78.1460',
     'ICBM': '11.6643, 78.1460',
   },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || 'google252c430f26167adc',
+  },
 };
 
 export default function RootLayout({
@@ -124,6 +127,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta name="google-site-verification" content="google252c430f26167adc" />
         <link rel="icon" href="/icon.png" type="image/png" />
         <link rel="shortcut icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/apple-icon.png" />
