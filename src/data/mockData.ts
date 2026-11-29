@@ -1,4 +1,5 @@
 import { Department, Product, Review } from '@/types/store';
+import { INITIAL_PRODUCTS } from './initialProducts';
 
 export const DEPARTMENTS: Department[] = [
   { id: 'all', name: 'Explore All Collections', icon: 'apps' },
@@ -8,16 +9,15 @@ export const DEPARTMENTS: Department[] = [
   { id: 'gifts', name: 'Gifts & Lifestyle', icon: 'redeem', count: 'Collection' },
 ];
 
-// Empty by default - User will add products manually via /admin
-export const HERO_HIGHLIGHTS: Product[] = [];
-export const HOT_DEALS: Product[] = [];
+export const HERO_HIGHLIGHTS: Product[] = INITIAL_PRODUCTS.slice(0, 4);
+export const HOT_DEALS: Product[] = INITIAL_PRODUCTS.filter((p) => p.discountBadge || p.tag);
 export const TOYS_SECTION: Product[] = [];
 export const CHAIRS_SECTION: Product[] = [];
 export const SHOES_SECTION: Product[] = [];
-export const FASHION_SECTION: Product[] = [];
-export const DECOR_SECTION: Product[] = [];
-export const FURNITURE_SECTION: Product[] = [];
-export const GIFTS_SECTION: Product[] = [];
+export const FASHION_SECTION: Product[] = INITIAL_PRODUCTS.filter((p) => p.category === 'fashion');
+export const DECOR_SECTION: Product[] = INITIAL_PRODUCTS.filter((p) => p.category === 'decor');
+export const FURNITURE_SECTION: Product[] = INITIAL_PRODUCTS.filter((p) => p.category === 'furniture');
+export const GIFTS_SECTION: Product[] = INITIAL_PRODUCTS.filter((p) => p.category === 'gifts');
 
 export const TESTIMONIALS: Review[] = [
   {

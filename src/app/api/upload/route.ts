@@ -154,8 +154,16 @@ export async function GET(request: NextRequest) {
 
       if (searchRes.resources && searchRes.resources.length > 0) {
         for (const res of searchRes.resources) {
-          const parts = (res.folder || '').split('/');
-          const cat = parts[parts.length - 1] || 'general';
+          // Cloudinary Search API leaves res.folder undefined, but public_id has full path:
+          // e.g. "mohanraj_legacy/fashion/vh1wut392faxwlp8awnr"
+          const parts = (res.public_id || '').split('/');
+          let cat = 'fashion';
+          if (parts.length >= 3) {
+            cat = parts[1]; // "fashion", "furniture", "decor", "gifts"
+          } else if (res.folder) {
+            cat = res.folder.split('/').pop() || 'fashion';
+          }
+
           results.push({
             id: res.public_id,
             name: `${res.filename || res.public_id.split('/').pop()}.${res.format}`,

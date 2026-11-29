@@ -138,12 +138,13 @@ export default function AdminPage() {
         return res.json();
       })
       .then((data) => {
-        if (data.items && data.items.length > 0) {
-          setMediaList((prev) => {
-            const existingUrls = new Set(prev.map((p) => p.url));
-            const newItems = data.items.filter((i: any) => !existingUrls.has(i.url));
-            return [...prev, ...newItems];
-          });
+        if (data.items && Array.isArray(data.items)) {
+          setMediaList(data.items);
+          try {
+            localStorage.setItem('mohanraj_legacy_media', JSON.stringify(data.items.slice(0, 60)));
+          } catch {
+            // ignore
+          }
         }
       })
       .catch(() => {});
