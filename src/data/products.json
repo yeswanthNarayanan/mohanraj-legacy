@@ -1,5 +1,47 @@
 [
   {
+    "id": "prod-1795969065178",
+    "title": "Astrology braclet  Hand prepared",
+    "category": "fashion",
+    "price": 1190,
+    "originalPrice": 1600,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795944744/mohanraj_legacy/fashion/zdnungho2f8p3jro7a0j.webp",
+    "rating": 5,
+    "reviewsCount": 65
+  },
+  {
+    "id": "prod-1795969010044",
+    "title": "Astrology braclet  Hand prepared",
+    "category": "fashion",
+    "price": 450,
+    "originalPrice": 540,
+    "discountBadge": "TRENDING",
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795944728/mohanraj_legacy/fashion/g0hm7g1px1modcatqkoy.webp",
+    "rating": 5,
+    "reviewsCount": 75
+  },
+  {
+    "id": "prod-1795968909225",
+    "title": "Astrology braclet  Hand prepared",
+    "category": "fashion",
+    "price": 650,
+    "originalPrice": 800,
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795966671/mohanraj_legacy/fashion/k8ndgb5cjzscztkglciy.webp",
+    "rating": 5,
+    "reviewsCount": 44
+  },
+  {
+    "id": "prod-1795968351644",
+    "title": "Astrology braclet  Hand prepared",
+    "category": "fashion",
+    "price": 999,
+    "originalPrice": 1299,
+    "discountBadge": "Trending",
+    "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795966955/mohanraj_legacy/fashion/yaxvklchqolvr06sczya.webp",
+    "rating": 5,
+    "reviewsCount": 68
+  },
+  {
     "id": "prod-fash-1",
     "title": "timeless beauty with our Blue Elegance Bracelet, featuring a graceful silver-tone design",
     "category": "fashion",
@@ -10,7 +52,12 @@
     "rating": 5,
     "reviewsCount": 84,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795954874/mohanraj_legacy/fashion/afariavuic67ygntszcc.webp",
-    "colors": [{ "name": "Silver Blue", "hex": "#688BBA" }],
+    "colors": [
+      {
+        "name": "Silver Blue",
+        "hex": "#688BBA"
+      }
+    ],
     "description": "Artisanal silver-tone handcrafted bracelet with genuine multifaceted blue zirconia crystals.",
     "inStock": true
   },
@@ -25,7 +72,12 @@
     "rating": 5,
     "reviewsCount": 42,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795958496/mohanraj_legacy/fashion/vh1wut392faxwlp8awnr.webp",
-    "colors": [{ "name": "Amethyst Violet", "hex": "#9B51E0" }],
+    "colors": [
+      {
+        "name": "Amethyst Violet",
+        "hex": "#9B51E0"
+      }
+    ],
     "description": "Handcrafted violet crystal bracelet with protective leaf charm and gold accents.",
     "inStock": true
   },
@@ -40,7 +92,12 @@
     "rating": 5,
     "reviewsCount": 38,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795958453/mohanraj_legacy/fashion/dff02oisksuz9gpy0t0q.webp",
-    "colors": [{ "name": "Ruby Rose", "hex": "#E0567A" }],
+    "colors": [
+      {
+        "name": "Ruby Rose",
+        "hex": "#E0567A"
+      }
+    ],
     "description": "Hand-prepared double-layer pink and black gemstone bracelet with luxury pearl center.",
     "inStock": true
   },
@@ -55,7 +112,12 @@
     "rating": 5,
     "reviewsCount": 56,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795954138/mohanraj_legacy/fashion/mu8iipaev7dl2eva5bym.webp",
-    "colors": [{ "name": "Golden Prism", "hex": "#E5B842" }],
+    "colors": [
+      {
+        "name": "Golden Prism",
+        "hex": "#E5B842"
+      }
+    ],
     "description": "Sparkling multifaceted crystal bracelet combining amber, emerald, and pink quartz stones.",
     "inStock": true
   },
@@ -70,7 +132,12 @@
     "rating": 5,
     "reviewsCount": 112,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945104/mohanraj_legacy/fashion/vj2iajwg8qjrhm3tuvnq.webp",
-    "colors": [{ "name": "Moonstone & Tiger Eye", "hex": "#D6E4E5" }],
+    "colors": [
+      {
+        "name": "Moonstone & Tiger Eye",
+        "hex": "#D6E4E5"
+      }
+    ],
     "description": "Sacred astrology bracelet with iridescent moonstone beads, tiger eye stones, and emerald rondelle.",
     "inStock": true
   },
@@ -84,7 +151,12 @@
     "rating": 5,
     "reviewsCount": 67,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795953982/mohanraj_legacy/fashion/aipuoaowb2bzcymhzpnu.webp",
-    "colors": [{ "name": "Red Jasper & Tiger Eye", "hex": "#A83223" }],
+    "colors": [
+      {
+        "name": "Red Jasper & Tiger Eye",
+        "hex": "#A83223"
+      }
+    ],
     "description": "Natural red jasper and polished tiger-eye gemstone bracelet for planetary grounding.",
     "inStock": true
   },
@@ -98,7 +170,12 @@
     "rating": 5,
     "reviewsCount": 51,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795953726/mohanraj_legacy/fashion/zslshcr4ddpmdapvg3vh.webp",
-    "colors": [{ "name": "Navaratna Beads", "hex": "#6B4226" }],
+    "colors": [
+      {
+        "name": "Navaratna Beads",
+        "hex": "#6B4226"
+      }
+    ],
     "description": "Artisanal 9-gem planetary balance bracelet crafted with authentic spherical stones.",
     "inStock": true
   },
@@ -113,7 +190,12 @@
     "rating": 5,
     "reviewsCount": 78,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795944986/mohanraj_legacy/fashion/rgdsid1rik5szdars0gq.webp",
-    "colors": [{ "name": "Tiger Eye & Citrine", "hex": "#B57519" }],
+    "colors": [
+      {
+        "name": "Tiger Eye & Citrine",
+        "hex": "#B57519"
+      }
+    ],
     "description": "Polished tiger eye with golden faceted citrine crystal for wealth, success, and prosperity.",
     "inStock": true
   },
@@ -128,7 +210,12 @@
     "rating": 5,
     "reviewsCount": 29,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795946006/mohanraj_legacy/furniture/f7pkqlziehmj7ory93ko.webp",
-    "colors": [{ "name": "Natural Cane", "hex": "#C8A26A" }],
+    "colors": [
+      {
+        "name": "Natural Cane",
+        "hex": "#C8A26A"
+      }
+    ],
     "description": "Handcrafted luxury natural cane and bamboo patio lounge suite with weather-resistant comfort cushions.",
     "inStock": true
   },
@@ -143,7 +230,12 @@
     "rating": 5,
     "reviewsCount": 24,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795946035/mohanraj_legacy/furniture/flvbwg2usdjusscdkvp1.webp",
-    "colors": [{ "name": "Vintage Teak Bamboo", "hex": "#A67B47" }],
+    "colors": [
+      {
+        "name": "Vintage Teak Bamboo",
+        "hex": "#A67B47"
+      }
+    ],
     "description": "Artisanal 3-seater garden and living room bamboo sofa built with organic harvested treated poles.",
     "inStock": true
   },
@@ -158,7 +250,12 @@
     "rating": 5,
     "reviewsCount": 46,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945946/mohanraj_legacy/furniture/uupfpayn9o6uyzyymd9y.webp",
-    "colors": [{ "name": "Honey Bamboo", "hex": "#D2A15C" }],
+    "colors": [
+      {
+        "name": "Honey Bamboo",
+        "hex": "#D2A15C"
+      }
+    ],
     "description": "Heavy-duty suspension bamboo hanging swing chair engineered for maximum comfort and relaxation.",
     "inStock": true
   },
@@ -172,7 +269,12 @@
     "rating": 5,
     "reviewsCount": 31,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945931/mohanraj_legacy/furniture/c9xqriwp9duqakj1ddl5.webp",
-    "colors": [{ "name": "Natural Cane", "hex": "#B88B4A" }],
+    "colors": [
+      {
+        "name": "Natural Cane",
+        "hex": "#B88B4A"
+      }
+    ],
     "description": "Artisanal handcrafted woven bamboo coffee table and matching accent chairs.",
     "inStock": true
   },
@@ -186,7 +288,12 @@
     "rating": 5,
     "reviewsCount": 19,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945919/mohanraj_legacy/furniture/rx69cucvagkkglidsdnu.webp",
-    "colors": [{ "name": "Classic Golden Cane", "hex": "#C2985B" }],
+    "colors": [
+      {
+        "name": "Classic Golden Cane",
+        "hex": "#C2985B"
+      }
+    ],
     "description": "Solid handcrafted bamboo daybed lounger for garden verandas and luxury living areas.",
     "inStock": true
   },
@@ -201,7 +308,12 @@
     "rating": 5,
     "reviewsCount": 33,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945783/mohanraj_legacy/furniture/rkxzaoaoo3zhzcwqjrix.webp",
-    "colors": [{ "name": "Golden Bamboo", "hex": "#BFA064" }],
+    "colors": [
+      {
+        "name": "Golden Bamboo",
+        "hex": "#BFA064"
+      }
+    ],
     "description": "Single artisanal bamboo lounge chair woven with high-tensile organic cane.",
     "inStock": true
   },
@@ -216,7 +328,12 @@
     "rating": 5,
     "reviewsCount": 189,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795946107/mohanraj_legacy/gifts/kfnd0w21zygzzxjgga5q.webp",
-    "colors": [{ "name": "Midnight Black", "hex": "#1E1E1E" }],
+    "colors": [
+      {
+        "name": "Midnight Black",
+        "hex": "#1E1E1E"
+      }
+    ],
     "description": "Awesome car dashboard decor with cool dragon look and eye-catching LED glow effect.",
     "inStock": true
   },
@@ -231,7 +348,12 @@
     "rating": 5,
     "reviewsCount": 74,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795946127/mohanraj_legacy/gifts/pzjy0git4qtg94no5h7e.webp",
-    "colors": [{ "name": "Onyx Black", "hex": "#2B2B2B" }],
+    "colors": [
+      {
+        "name": "Onyx Black",
+        "hex": "#2B2B2B"
+      }
+    ],
     "description": "Premium zinc-alloy metallic finish keychain accessory for luxury car fobs and keys.",
     "inStock": true
   },
@@ -246,7 +368,12 @@
     "rating": 5,
     "reviewsCount": 52,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945664/mohanraj_legacy/decor/xon99vcpfu7j2i1srkgo.webp",
-    "colors": [{ "name": "Antique Gold", "hex": "#C59A45" }],
+    "colors": [
+      {
+        "name": "Antique Gold",
+        "hex": "#C59A45"
+      }
+    ],
     "description": "Artisanal decorative vessel handcrafted with burnished metallic accents for living dining consoles.",
     "inStock": true
   },
@@ -261,7 +388,12 @@
     "rating": 5,
     "reviewsCount": 41,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945648/mohanraj_legacy/decor/kc76sypcwi25kmdaio5j.webp",
-    "colors": [{ "name": "Warm Terracotta", "hex": "#A85A3C" }],
+    "colors": [
+      {
+        "name": "Warm Terracotta",
+        "hex": "#A85A3C"
+      }
+    ],
     "description": "Sculptural table accent piece handcrafted to bring organic luxury vibes to interior spaces.",
     "inStock": true
   },
@@ -276,7 +408,12 @@
     "rating": 5,
     "reviewsCount": 37,
     "image": "https://res.cloudinary.com/anmcygop/image/upload/v1795945635/mohanraj_legacy/decor/msjyjaguwiyabzdhmvsi.webp",
-    "colors": [{ "name": "Matte Earth", "hex": "#8B6B58" }],
+    "colors": [
+      {
+        "name": "Matte Earth",
+        "hex": "#8B6B58"
+      }
+    ],
     "description": "Earthy minimalist tabletop candle centerpiece creating ambient mood illumination.",
     "inStock": true
   }

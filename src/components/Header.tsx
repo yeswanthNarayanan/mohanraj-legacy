@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { useCart } from '@/context/CartContext';
 import { DEPARTMENTS } from '@/data/mockData';
 import WhatsAppIcon from './WhatsAppIcon';
+import BrandLogo from './BrandLogo';
 import { getWhatsAppGeneralChatUrl, WHATSAPP_DISPLAY_PHONE } from '@/utils/whatsapp';
 import {
   Search,
@@ -92,11 +93,7 @@ export default function Header() {
           </button>
 
           <a href="#" className="flex items-center gap-2 group min-w-0">
-            <img
-              src="/icon.png"
-              alt="Mohanraj Legacy Emblem"
-              className="w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-[#c06c54]/30 object-cover shadow-xs flex-shrink-0 group-hover:scale-105 transition-transform"
-            />
+            <BrandLogo size="sm" />
             <span className="text-lg sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-on-surface truncate flex items-center">
               MOHANRAJ <span className="text-primary font-serif italic mx-1 sm:mx-1.5 font-light">LEGACY</span>
             </span>

@@ -29,6 +29,7 @@ import { getWhatsAppProductUrl } from '@/utils/whatsapp';
 import { DEPARTMENTS } from '@/data/mockData';
 import { Product } from '@/types/store';
 import { useProducts } from '@/context/ProductsContext';
+import BrandLogo from '@/components/BrandLogo';
 
 interface UploadedMediaItem {
   id: string;
@@ -539,11 +540,7 @@ export default function AdminPage() {
               <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5" />
             </Link>
             <div className="min-w-0 flex items-center gap-1.5 sm:gap-2">
-              <img
-                src="/icon.png"
-                alt="Mohanraj Legacy Emblem"
-                className="w-6 h-6 sm:w-7 sm:h-7 rounded-full border border-primary/20 object-cover flex-shrink-0"
-              />
+              <BrandLogo size="sm" />
               <span className="text-base sm:text-xl font-extrabold tracking-tight text-on-surface flex items-center truncate">
                 MOHANRAJ <span className="text-primary font-serif italic mx-1 font-light">LEGACY</span>
                 <span className="hidden sm:inline-block ml-2 text-[10px] font-black uppercase tracking-wider bg-primary/10 text-primary px-2 py-0.5 rounded">
