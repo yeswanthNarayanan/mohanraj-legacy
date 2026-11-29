@@ -4,7 +4,7 @@ import { CartProvider } from '@/context/CartContext';
 import { ProductsProvider } from '@/context/ProductsContext';
 import StructuredData from '@/components/StructuredData';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://mohanrajlegacy.vercel.app';
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://mohanraj-legacy.vercel.app').replace(/\/$/, '');
 
 export const viewport: Viewport = {
   themeColor: '#A83223',

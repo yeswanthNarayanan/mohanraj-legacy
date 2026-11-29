@@ -1,7 +1,7 @@
 import React from 'react';
 
 export default function StructuredData() {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://mohanrajlegacy.vercel.app';
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://mohanraj-legacy.vercel.app').replace(/\/$/, '');
 
   // 1. Local Business & Flagship Showroom Schema (Crucial for Local Salem & Tamil Nadu Google Maps / Search ranking)
   const localBusinessSchema = {

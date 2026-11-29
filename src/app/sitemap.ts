@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://mohanrajlegacy.vercel.app';
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://mohanraj-legacy.vercel.app').replace(/\/$/, '');
   const lastModified = new Date();
 
   return [
@@ -12,46 +12,34 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${siteUrl}/#category-fashion`,
+      url: `${siteUrl}/?category=fashion`,
       lastModified,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/#category-decor`,
+      url: `${siteUrl}/?category=decor`,
       lastModified,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/#category-furniture`,
+      url: `${siteUrl}/?category=furniture`,
       lastModified,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/#category-gifts`,
+      url: `${siteUrl}/?category=gifts`,
       lastModified,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/#featured-deals`,
+      url: `${siteUrl}/?deals=active`,
       lastModified,
       changeFrequency: 'daily',
       priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/#reviews`,
-      lastModified,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${siteUrl}/#mindful-living`,
-      lastModified,
-      changeFrequency: 'monthly',
-      priority: 0.7,
     },
   ];
 }
